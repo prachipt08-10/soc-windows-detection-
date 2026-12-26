@@ -7,7 +7,7 @@ A home lab where I monitored a Windows 11 laptop with Wazuh and Sysmon, simulate
 - Windows 11 endpoint with Wazuh agent 4.9.2
 - Sysmon 15.31 with the SwiftOnSecurity configuration
 
-![Agent active](screenshots/fig0_agent_active.png)
+![Agent active](fig0_agent_active.png)
 
 ## Results
 
@@ -25,12 +25,12 @@ The level 10 correlation rule 60204 did not appear in my test, probably because 
 ![New user details](fig2_new_user_details.png)
 
 ### 2. Password guessing and lockout
-![Failed logons](screenshots/fig3_failed_logons.png)
-![Account locked](screenshots/fig4_account_locked.png)
+![Failed logons](fig3_failed_logons.png)
+![Account locked](fig4_account_locked.png)
 
 ### 3. Encoded PowerShell command
-![PowerShell alert](screenshots/fig5_powershell_alert.png)
-![PowerShell details](screenshots/fig6_powershell_details.png)
+![PowerShell alert](fig5_powershell_alert.png)
+![PowerShell details](fig6_powershell_details.png)
 
 ## Troubleshooting
 The first encoded command raised no alert. Sysmon had logged it, but the agent log showed no sign that the Sysmon channel was being read. After restarting the agent and repeating the test, rule 92057 fired.
