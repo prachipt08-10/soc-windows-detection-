@@ -2,6 +2,8 @@
 
 A home lab where I monitored a Windows 11 laptop with Wazuh and Sysmon, simulated attacker behaviour and investigated the alerts as a SOC analyst. All testing was done on my own machine.
 
+📄 [Read the full incident report](Incident_Report.pdf)
+
 ## Lab setup
 - Wazuh server in VirtualBox (host-only network)
 - Windows 11 endpoint with Wazuh agent 4.9.2
