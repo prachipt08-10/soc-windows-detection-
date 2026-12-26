@@ -21,8 +21,8 @@ A home lab where I monitored a Windows 11 laptop with Wazuh and Sysmon, simulate
 The level 10 correlation rule 60204 did not appear in my test, probably because the failed logons came in two separate groups.
 
 ### 1. New user account
-![New user alert](screenshots/fig1_new_user_alert.png)
-![New user details](screenshots/fig2_new_user_details.png)
+![New user alert](fig1_new_user_alert.png)
+![New user details](fig2_new_user_details.png)
 
 ### 2. Password guessing and lockout
 ![Failed logons](screenshots/fig3_failed_logons.png)
